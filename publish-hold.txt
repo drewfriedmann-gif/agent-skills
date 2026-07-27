@@ -1,0 +1,13 @@
+# Files that are deliberately DIFFERENT in this public repo.
+#
+# publish.ps1 will never overwrite anything listed here. Use this when the
+# public version has to say something the master version does not, and that
+# difference should survive every future publish.
+#
+# Paths are relative to this repo, using forward slashes.
+# Lines starting with # are ignored.
+
+# Master points readers at references/phase-3-full-text.md, a full chapter of
+# The Running Mount that is deliberately not published here. The public version
+# points at the book instead. A publish must never revert that.
+capture-clarify-communicate/communication-mapping/SKILL.md

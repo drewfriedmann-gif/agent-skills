@@ -1,0 +1,19 @@
+# Which skills are public.
+#
+# Format:   project-folder / skill-name [+ extra-file, extra-file]
+#
+# By default ONLY SKILL.md is published. Anything else that lives in the
+# master skill folder stays private unless you name it after a + sign.
+# That includes references/ folders and .skill bundles.
+#
+# A skill that is not listed here is not published. Silence means private.
+#
+# Lines starting with # are ignored.
+
+code-translator / code-translator
+
+capture-clarify-communicate / clarity-coach
+capture-clarify-communicate / communication-mapping
+capture-clarify-communicate / context-interview
+capture-clarify-communicate / insight-extractor
+capture-clarify-communicate / persona-pain-mapper + references/portable-prompt.md
